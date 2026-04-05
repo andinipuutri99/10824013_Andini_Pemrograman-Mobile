@@ -1,0 +1,97 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram name="Page-1" id="dgZhgElUIFMLaEmAnO1g">
+    <mxGraphModel dx="983" dy="645" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-3" edge="1" parent="1" source="KJXFjGdObxNMNsiZsBj5-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KJXFjGdObxNMNsiZsBj5-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Start" vertex="1">
+          <mxGeometry height="50" width="80" x="383" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-5" edge="1" parent="1" source="KJXFjGdObxNMNsiZsBj5-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KJXFjGdObxNMNsiZsBj5-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-2" parent="1" style="whiteSpace=wrap;html=1;" value="Tampilkan Login Page" vertex="1">
+          <mxGeometry height="60" width="120" x="363" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-7" edge="1" parent="1" source="KJXFjGdObxNMNsiZsBj5-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KJXFjGdObxNMNsiZsBj5-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-4" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Input Username&amp;nbsp;&lt;div&gt;&amp;amp; Password&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="333" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-11" edge="1" parent="1" source="KJXFjGdObxNMNsiZsBj5-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KJXFjGdObxNMNsiZsBj5-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-16" edge="1" parent="1" source="KJXFjGdObxNMNsiZsBj5-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KJXFjGdObxNMNsiZsBj5-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Apakah Input Kosong?" vertex="1">
+          <mxGeometry height="80" width="110" x="368" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-10" parent="1" style="whiteSpace=wrap;html=1;" value="Menampilkan Pop-up &quot;Field tidak boleh kosong&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="533" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-12" edge="1" parent="1" source="KJXFjGdObxNMNsiZsBj5-10" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="593" y="340" />
+            </Array>
+            <mxPoint x="503" y="450" as="sourcePoint" />
+            <mxPoint x="423" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-18" edge="1" parent="1" source="KJXFjGdObxNMNsiZsBj5-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KJXFjGdObxNMNsiZsBj5-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-21" edge="1" parent="1" source="KJXFjGdObxNMNsiZsBj5-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KJXFjGdObxNMNsiZsBj5-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-15" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Apakah&amp;nbsp;&lt;div&gt;Data Valid?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="110" x="368" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-17" parent="1" style="whiteSpace=wrap;html=1;" value="Menampilkan Pop-up &quot;Username/Password salah&quot;" vertex="1">
+          <mxGeometry height="60" width="135" x="198" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-19" edge="1" parent="1" source="KJXFjGdObxNMNsiZsBj5-17" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="268" y="340" />
+            </Array>
+            <mxPoint x="498" y="480" as="sourcePoint" />
+            <mxPoint x="423" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-23" edge="1" parent="1" source="KJXFjGdObxNMNsiZsBj5-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KJXFjGdObxNMNsiZsBj5-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-20" parent="1" style="whiteSpace=wrap;html=1;" value="Simpan Username" vertex="1">
+          <mxGeometry height="60" width="120" x="363" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-25" edge="1" parent="1" source="KJXFjGdObxNMNsiZsBj5-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KJXFjGdObxNMNsiZsBj5-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-22" parent="1" style="whiteSpace=wrap;html=1;" value="Navigate ke Home Page dan Menampilkan&amp;nbsp;&lt;div&gt;&quot;Welcome Back, [Username]&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="255" x="295.5" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-24" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="End" vertex="1">
+          <mxGeometry height="40" width="75" x="385.5" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ya" vertex="1">
+          <mxGeometry height="30" width="60" x="473" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Tidak" vertex="1">
+          <mxGeometry height="30" width="60" x="419" y="523" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Tidak" vertex="1">
+          <mxGeometry height="30" width="60" x="325.5" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="KJXFjGdObxNMNsiZsBj5-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ya" vertex="1">
+          <mxGeometry height="30" width="60" x="418" y="640" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
